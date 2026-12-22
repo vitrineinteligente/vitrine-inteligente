@@ -1,2 +1,2 @@
 # vitrine-inteligente
-Minha loja Vitrine Inteligente.
+loja Vitrine Inteligente.
